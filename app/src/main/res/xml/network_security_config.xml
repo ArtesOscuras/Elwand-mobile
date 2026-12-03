@@ -1,0 +1,7 @@
+<?xml version="1.0" encoding="utf-8"?>
+<network-security-config>
+    <!-- Tailscale Serve / Cloudflare Tunnel provide HTTPS. Plain HTTP is
+         allowed for LAN testing and direct tailnet addresses; the app warns
+         about unencrypted connections in the connect screen. -->
+    <base-config cleartextTrafficPermitted="true" />
+</network-security-config>
